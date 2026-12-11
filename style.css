@@ -1,4 +1,4 @@
-/* ESTILOS GENERALES */
+/* CONFIGURACIÓN GENERAL */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -286,6 +286,39 @@ nav a.active {
     transform: scale(1.25);
 }
 
+/* VIDEO PUBLICITARIO */
+.video-section {
+    padding: 80px 20px;
+    background: #fff7f8;
+}
+
+.video-container {
+    max-width: 850px;
+    margin: 35px auto 0;
+    padding: 12px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(120, 50, 70, 0.15);
+    overflow: hidden;
+}
+
+.video-container video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #2b2025;
+    border-radius: 14px;
+}
+
+.video-caption {
+    text-align: center;
+    color: #956477;
+    font-size: 15px;
+    font-style: italic;
+    margin-top: 22px;
+}
+
 /* PRODUCTOS */
 .product-grid {
     display: grid;
@@ -431,8 +464,20 @@ footer p + p {
         width: 35px;
         height: 35px;
     }
-}
 
+    .video-section {
+        padding: 55px 0;
+    }
+
+    .video-container {
+        padding: 7px;
+        border-radius: 16px;
+    }
+
+    .video-container video {
+        border-radius: 11px;
+    }
+}
 
 /* ESTILOS PARA LAS PÁGINAS INTERNAS */
 .inner-hero {
@@ -443,15 +488,18 @@ footer p + p {
         linear-gradient(rgba(65, 39, 50, 0.63), rgba(65, 39, 50, 0.63)),
         url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=85") center/cover;
 }
+
 .inner-hero h1 {
     font-family: Georgia, serif;
     font-size: clamp(2.3rem, 5vw, 3.6rem);
     margin-bottom: 10px;
 }
+
 .inner-hero p {
     max-width: 650px;
     margin: 0 auto;
 }
+
 .info-panel {
     max-width: 850px;
     margin: 0 auto;
@@ -460,57 +508,68 @@ footer p + p {
     border-radius: 18px;
     box-shadow: 0 5px 22px rgba(80, 40, 55, 0.09);
 }
+
 .info-panel h2 {
     color: #713d52;
     font-family: Georgia, serif;
     margin-bottom: 14px;
 }
+
 .info-panel p + p {
     margin-top: 14px;
 }
+
 .value-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 22px;
     margin-top: 28px;
 }
+
 .value-card {
     padding: 25px;
     background: #f9edf2;
     border-radius: 15px;
 }
+
 .value-card h3 {
     color: #a74368;
     margin-bottom: 8px;
 }
+
 .contact-layout {
     display: grid;
     grid-template-columns: 0.85fr 1.15fr;
     gap: 28px;
     align-items: start;
 }
+
 .contact-details {
     background: #f9edf2;
     border-radius: 18px;
     padding: 28px;
 }
+
 .contact-details h2 {
     color: #713d52;
     font-family: Georgia, serif;
     margin-bottom: 12px;
 }
+
 .contact-form {
     background: white;
     padding: 28px;
     border-radius: 18px;
     box-shadow: 0 5px 22px rgba(80, 40, 55, 0.09);
 }
+
 .contact-form label {
     display: block;
     color: #713d52;
     font-weight: 700;
     margin: 14px 0 6px;
 }
+
 .contact-form input,
 .contact-form textarea {
     width: 100%;
@@ -521,26 +580,31 @@ footer p + p {
     color: #443b3d;
     background: #fffafc;
 }
+
 .contact-form textarea {
     min-height: 130px;
     resize: vertical;
 }
+
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: 2px solid #d99bb3;
     border-color: #a74368;
 }
+
 .contact-form button {
     border: 0;
     cursor: pointer;
     font: inherit;
     margin-top: 18px;
 }
+
 .form-message {
     margin-top: 14px;
     color: #713d52;
     font-weight: 600;
 }
+
 @media (max-width: 700px) {
     .value-grid,
     .contact-layout {
